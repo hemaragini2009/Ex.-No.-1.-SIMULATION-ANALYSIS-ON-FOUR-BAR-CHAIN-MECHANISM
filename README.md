@@ -32,7 +32,8 @@
 ## Output:
 <img width="1407" height="863" alt="Screenshot 2026-12-03 100544" src="https://github.com/user-attachments/assets/81226c98-e4e3-42c0-9791-c154f04b0604" />
 <img width="1392" height="777" alt="Screenshot 2026-12-03 100623" src="https://github.com/user-attachments/assets/09c338b2-c4c0-40b7-a338-4c9c5f55c788" />
-<img width="1392" height="777" alt="Screenshot 2026-12-03 100623" src="https://github.com/user-attachments/assets/77e953e0-104b-4907-839e-e8d29918839e" />
+<img width="1617" height="748" alt="Screenshot 2026-12-03 100641" src="https://github.com/user-attachments/assets/565643f6-5c6f-4387-958d-ffbb68b1aeee" />
+
 
 
 ### Name: Hemaragini K
